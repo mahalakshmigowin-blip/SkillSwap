@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Explore Students - SkillSwap</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+    <h2>SkillSwap</h2>
+
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="explore.html">Explore Students</a>
+        <a href="requests.html">My Requests</a>
+        <a href="connections.html">My Connections</a>
+        <a href="#" onclick="logout()">Logout</a>
+    </div>
+</nav>
+
+    <section class="explore-section">
+
+        <h1>Find Your Learning Partner</h1>
+
+        <p>Discover students who can teach the skills you want to learn.</p>
+
+        <input
+            type="text"
+            id="searchSkill"
+            placeholder="Search a skill, e.g. Python">
+
+        <button onclick="searchStudents()">Search</button>
+        <button onclick="location.reload()">Show All Students</button>
+        <div class="match-section">
+    <h2>Find Your Skill Matches</h2>
+    <p>Enter your skills to find students who match your interests.</p>
+
+    <input type="text" id="myTeach" placeholder="Skill I can teach (e.g. Java)">
+
+    <input type="text" id="myLearn" placeholder="Skill I want to learn (e.g. Python)">
+
+    <button onclick="findMatches()">Find Matches</button>
+</div>
+        <div class="student-container" id="studentList">
+
+        </div>
+
+    </section>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

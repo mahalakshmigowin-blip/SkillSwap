@@ -1,0 +1,315 @@
+/* Basic settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f8f7ff;
+    color: #25213b;
+}
+
+/* Navigation bar */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background-color: white;
+}
+
+header h2 {
+    color: #7054d8;
+    font-size: 28px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    margin-left: 25px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #7054d8;
+}
+
+.register-btn {
+    background-color: #7054d8;
+    color: white;
+    padding: 11px 20px;
+    border-radius: 6px;
+}
+
+/* Main section */
+.hero {
+    text-align: center;
+    padding: 120px 20px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    color: #30245c;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #666;
+    line-height: 1.7;
+    margin-bottom: 35px;
+}
+
+/* Buttons */
+.main-btn,
+.secondary-btn {
+    display: inline-block;
+    text-decoration: none;
+    padding: 14px 25px;
+    border-radius: 7px;
+    margin: 8px;
+}
+
+.main-btn {
+    background-color: #7054d8;
+    color: white;
+}
+
+.secondary-btn {
+    border: 2px solid #7054d8;
+    color: #7054d8;
+}
+
+/* About section */
+.about {
+    text-align: center;
+    padding: 65px 20px;
+    background-color: white;
+}
+
+.about h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+    color: #7054d8;
+}
+
+.about p {
+    font-size: 17px;
+    color: #666;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 22px;
+    background-color: #30245c;
+    color: white;
+}
+/* Registration Page */
+
+.register-container {
+    width: 450px;
+    max-width: 90%;
+    margin: 50px auto;
+    padding: 35px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.register-container h1 {
+    text-align: center;
+    color: #7054d8;
+    margin-bottom: 10px;
+}
+
+.register-container p {
+    text-align: center;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.register-container label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: bold;
+}
+
+.register-container input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.register-container button {
+    width: 100%;
+    padding: 13px;
+    background: #7054d8;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.register-container button:hover {
+    background: #5036b0;
+}
+
+.login-link {
+    margin-top: 20px;
+}
+
+.login-link a,
+.back-home {
+    color: #7054d8;
+    text-decoration: none;
+}
+
+.back-home {
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+}
+/* Explore Students Page */
+
+.explore-section {
+    text-align: center;
+    padding: 60px 8%;
+}
+
+.explore-section h1 {
+    color: #30245c;
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.explore-section > p {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+#searchSkill {
+    width: 300px;
+    max-width: 65%;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.explore-section > button {
+    padding: 13px 22px;
+    background: #7054d8;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.student-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 45px;
+}
+
+.student-card {
+    background: white;
+    width: 250px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    text-align: left;
+}
+
+.student-card h2 {
+    color: #7054d8;
+    margin-bottom: 20px;
+}
+
+.student-card p {
+    margin-bottom: 15px;
+    color: #555;
+}
+
+.student-card button {
+    width: 100%;
+    padding: 11px;
+    background: #7054d8;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.match-section {
+    text-align: center;
+    background-color: #f3eaff;
+    padding: 30px;
+    margin: 30px auto;
+    border-radius: 12px;
+    max-width: 800px;
+}
+
+.match-section h2 {
+    color: #6c3bbf;
+    margin-bottom: 10px;
+}
+
+.match-section p {
+    margin-bottom: 20px;
+}
+
+.match-section input {
+    padding: 12px;
+    margin: 8px;
+    width: 220px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.match-section button {
+    padding: 12px 20px;
+    background-color: #6c3bbf;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.match-section button:hover {
+    background-color: #512a91;
+}
+/* NAVIGATION MENU */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #6c3fc5;
+    padding: 15px 30px;
+    color: white;
+}
+
+.navbar h2 {
+    margin: 0;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: #ffd700;
+}
